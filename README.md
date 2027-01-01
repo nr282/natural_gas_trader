@@ -1,9 +1,11 @@
 ## Natural Gas Trader 
 
-Natural Gas Trading relies on Supply and Demand. The highest variable component of the Supply and Demand is Residential Consumption of Natural Gas. Natural Gas Trader calls into PredictGas
-to calculate the day over day change in the residential consumption of natural gas. 
+Natural Gas Trading relies on Supply and Demand. The highest variable component of the Supply and Demand is Residential Consumption of Natural Gas. Spectral Technologies can predict real-time Residential Natural Gas Consumption Estimates using our own proprietary models, professional weather data with around a 5% skill rate. This repository Natural Gas Trader calculates this with a focus on trading. 
+
+Natural Gas Trader calls into PredictGas to calculate the day over day change in the residential consumption of natural gas. 
 
 Reduction in projected consumption implies reduced prices. 
+
 Increase in projected consumption implies increased prices. 
 
 ## Usage
