@@ -22,4 +22,5 @@ git clone https://github.com/nr282/natural_gas_trader.git
 ### Step 4: Use Consumption Reports to Trade, ideally profitably.
 
 ## Major Technology 
+Our techniques are better than others because we use our own prop technology, which can be found here: 
 https://github.com/nr282/FDTT/tree/main
