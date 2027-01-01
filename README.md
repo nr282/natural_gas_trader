@@ -20,3 +20,6 @@ git clone https://github.com/nr282/natural_gas_trader.git
 ### Step 3: Analyze logs for Consumption Changes and Updates
 
 ### Step 4: Use Consumption Reports to Trade, ideally profitably.
+
+## Major Technology 
+https://github.com/nr282/FDTT/tree/main
