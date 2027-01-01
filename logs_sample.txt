@@ -1,0 +1,99 @@
+2027-01-01 15:00:14 - INFO - Processing State New Jersey for date 2026-12-26
+2027-01-01 15:06:46 - INFO - Total Natural Gas Consumption 72627.20854994183 for the current date is 2026-12-26
+2027-01-01 15:06:46 - INFO - Processing State New York for date 2026-12-26
+2027-01-01 15:07:49 - INFO - Total Natural Gas Consumption 118082.98992413106 for the current date is 2026-12-26
+2027-01-01 15:07:49 - INFO - Processing State Pennsylvania for date 2026-12-26
+2027-01-01 15:08:50 - INFO - Total Natural Gas Consumption 76842.73104992486 for the current date is 2026-12-26
+2027-01-01 15:08:50 - INFO - Processing State Texas for date 2026-12-26
+2027-01-01 15:09:51 - INFO - Total Natural Gas Consumption 69285.31717539803 for the current date is 2026-12-26
+2027-01-01 15:09:51 - INFO - Processing State California for date 2026-12-26
+2027-01-01 15:10:54 - INFO - Total Natural Gas Consumption 128642.69617556011 for the current date is 2026-12-26
+2027-01-01 15:10:54 - INFO - Processing State Virginia for date 2026-12-26
+2027-01-01 15:11:57 - INFO - Total Natural Gas Consumption 28911.90477711427 for the current date is 2026-12-26
+2027-01-01 15:11:57 - INFO - Processing State Maryland for date 2026-12-26
+2027-01-01 15:13:00 - INFO - Total Natural Gas Consumption 28189.0186590922 for the current date is 2026-12-26
+2027-01-01 15:13:00 - INFO - Total Natural Gas Consumption with total 522581.8663111624 for the date is 2026-12-26
+2027-01-01 15:13:00 - INFO - Processing State New Jersey for date 2026-12-27
+2027-01-01 15:14:04 - INFO - Total Natural Gas Consumption 72608.55365101935 for the current date is 2026-12-27
+2027-01-01 15:14:04 - INFO - Processing State New York for date 2026-12-27
+2027-01-01 15:15:08 - INFO - Total Natural Gas Consumption 118084.98910573928 for the current date is 2026-12-27
+2027-01-01 15:15:08 - INFO - Processing State Pennsylvania for date 2026-12-27
+2027-01-01 15:16:09 - INFO - Total Natural Gas Consumption 76832.6135639482 for the current date is 2026-12-27
+2027-01-01 15:16:09 - INFO - Processing State Texas for date 2026-12-27
+2027-01-01 15:17:13 - INFO - Total Natural Gas Consumption 69276.99197129252 for the current date is 2026-12-27
+2027-01-01 15:17:13 - INFO - Processing State California for date 2026-12-27
+2027-01-01 15:18:16 - INFO - Total Natural Gas Consumption 127057.34889989153 for the current date is 2026-12-27
+2027-01-01 15:18:16 - INFO - Processing State Virginia for date 2026-12-27
+2027-01-01 15:19:20 - INFO - Total Natural Gas Consumption 28210.171304457024 for the current date is 2026-12-27
+2027-01-01 15:19:20 - INFO - Processing State Maryland for date 2026-12-27
+2027-01-01 15:20:23 - INFO - Total Natural Gas Consumption 27652.362355557612 for the current date is 2026-12-27
+2027-01-01 15:20:23 - INFO - Total Natural Gas Consumption with total 519723.0308519055 for the date is 2026-12-27
+2027-01-01 15:20:23 - INFO - Processing State New Jersey for date 2026-12-28
+2027-01-01 15:21:26 - INFO - Total Natural Gas Consumption 72592.05462484967 for the current date is 2026-12-28
+2027-01-01 15:21:26 - INFO - Processing State New York for date 2026-12-28
+2027-01-01 15:22:29 - INFO - Total Natural Gas Consumption 118090.820529456 for the current date is 2026-12-28
+2027-01-01 15:22:29 - INFO - Processing State Pennsylvania for date 2026-12-28
+2027-01-01 15:23:33 - INFO - Total Natural Gas Consumption 76828.3865988093 for the current date is 2026-12-28
+2027-01-01 15:23:33 - INFO - Processing State Texas for date 2026-12-28
+2027-01-01 15:24:35 - INFO - Total Natural Gas Consumption 69252.9032363893 for the current date is 2026-12-28
+2027-01-01 15:24:35 - INFO - Processing State California for date 2026-12-28
+2027-01-01 15:25:38 - INFO - Total Natural Gas Consumption 125706.8885916106 for the current date is 2026-12-28
+2027-01-01 15:25:38 - INFO - Processing State Virginia for date 2026-12-28
+2027-01-01 15:26:42 - INFO - Total Natural Gas Consumption 28490.223064619076 for the current date is 2026-12-28
+2027-01-01 15:26:42 - INFO - Processing State Maryland for date 2026-12-28
+2027-01-01 15:27:44 - INFO - Total Natural Gas Consumption 27775.073211953662 for the current date is 2026-12-28
+2027-01-01 15:27:44 - INFO - Total Natural Gas Consumption with total 518736.3498576876 for the date is 2026-12-28
+2027-01-01 15:27:44 - INFO - Processing State New Jersey for date 2026-12-29
+2027-01-01 15:28:47 - INFO - Total Natural Gas Consumption 72600.32613663604 for the current date is 2026-12-29
+2027-01-01 15:28:47 - INFO - Processing State New York for date 2026-12-29
+2027-01-01 15:29:49 - INFO - Total Natural Gas Consumption 118093.53002200807 for the current date is 2026-12-29
+2027-01-01 15:29:49 - INFO - Processing State Pennsylvania for date 2026-12-29
+2027-01-01 15:30:51 - INFO - Total Natural Gas Consumption 76818.06253771298 for the current date is 2026-12-29
+2027-01-01 15:30:51 - INFO - Processing State Texas for date 2026-12-29
+2027-01-01 15:31:54 - INFO - Total Natural Gas Consumption 69218.65546376146 for the current date is 2026-12-29
+2027-01-01 15:31:54 - INFO - Processing State California for date 2026-12-29
+2027-01-01 15:32:55 - INFO - Total Natural Gas Consumption 128338.19351987392 for the current date is 2026-12-29
+2027-01-01 15:32:55 - INFO - Processing State Virginia for date 2026-12-29
+2027-01-01 15:33:58 - INFO - Total Natural Gas Consumption 28256.800498993958 for the current date is 2026-12-29
+2027-01-01 15:33:58 - INFO - Processing State Maryland for date 2026-12-29
+2027-01-01 15:35:01 - INFO - Total Natural Gas Consumption 27698.336876186717 for the current date is 2026-12-29
+2027-01-01 15:35:01 - INFO - Total Natural Gas Consumption with total 521023.90505517315 for the date is 2026-12-29
+2027-01-01 15:35:01 - INFO - Processing State New Jersey for date 2026-12-30
+2027-01-01 15:36:02 - INFO - Total Natural Gas Consumption 72605.20984838228 for the current date is 2026-12-30
+2027-01-01 15:36:02 - INFO - Processing State New York for date 2026-12-30
+2027-01-01 15:37:04 - INFO - Total Natural Gas Consumption 118094.52865809314 for the current date is 2026-12-30
+2027-01-01 15:37:04 - INFO - Processing State Pennsylvania for date 2026-12-30
+2027-01-01 15:38:04 - INFO - Total Natural Gas Consumption 76810.30032109361 for the current date is 2026-12-30
+2027-01-01 15:38:04 - INFO - Processing State Texas for date 2026-12-30
+2027-01-01 15:39:05 - INFO - Total Natural Gas Consumption 69209.6236186202 for the current date is 2026-12-30
+2027-01-01 15:39:05 - INFO - Processing State California for date 2026-12-30
+2027-01-01 15:40:06 - INFO - Total Natural Gas Consumption 127873.22709230386 for the current date is 2026-12-30
+2027-01-01 15:40:06 - INFO - Processing State Virginia for date 2026-12-30
+2027-01-01 15:41:09 - INFO - Total Natural Gas Consumption 27846.867132808944 for the current date is 2026-12-30
+2027-01-01 15:41:09 - INFO - Processing State Maryland for date 2026-12-30
+2027-01-01 15:42:29 - INFO - Total Natural Gas Consumption 27415.1334981362 for the current date is 2026-12-30
+2027-01-01 15:42:29 - INFO - Total Natural Gas Consumption with total 519854.8901694382 for the date is 2026-12-30
+2027-01-01 15:42:29 - INFO - Processing State New Jersey for date 2026-12-31
+2027-01-01 15:44:32 - INFO - Total Natural Gas Consumption 72516.04911096134 for the current date is 2026-12-31
+2027-01-01 15:44:32 - INFO - Processing State New York for date 2026-12-31
+2027-01-01 15:46:17 - INFO - Total Natural Gas Consumption 118089.78561404852 for the current date is 2026-12-31
+2027-01-01 15:46:17 - INFO - Processing State Pennsylvania for date 2026-12-31
+2027-01-01 15:47:48 - INFO - Total Natural Gas Consumption 76804.05142372241 for the current date is 2026-12-31
+2027-01-01 15:47:48 - INFO - Processing State Texas for date 2026-12-31
+2027-01-01 15:49:17 - INFO - Total Natural Gas Consumption 69209.86679468515 for the current date is 2026-12-31
+2027-01-01 15:49:17 - INFO - Processing State California for date 2026-12-31
+2027-01-01 15:51:06 - INFO - Total Natural Gas Consumption 127509.79875218068 for the current date is 2026-12-31
+2027-01-01 15:51:06 - INFO - Processing State Virginia for date 2026-12-31
+
+Nate's Analysis of the Data:
+----------------------------
+
+Consider the baseline being the Total Natural Gas Consumption for 2026-12-26. This number is: 522581.
+
+During this period, Natural Gas Prices Declined. Our technique predicts this.
+
+2026-12-27: Pct Change: 519723 / 522581 = 0.994 = 99.4%
+2026-12-28: Pct Change: 518736 / 522581 = 0.992 = 99.2%
+2026-12-29: Pct Change: 521023 / 522581 = 0.997 = 99.7%
+2026-12-30: Pct Change: 519854 / 522581 = 0.9947 = 99.47%
+
