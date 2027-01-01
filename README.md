@@ -15,4 +15,6 @@ git clone https://github.com/nr282/natural_gas_trader.git
 ### Step 2: Type python main.py
 
 
-### Analyze logs for Consumption Changes and Updates
+### Step 3: Analyze logs for Consumption Changes and Updates
+
+### Step 4: Use Consumption Reports to Trade, ideally profitably.
