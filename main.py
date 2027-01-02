@@ -1,5 +1,5 @@
 """
-Core element is to trade Natural Gas with these techniques.
+Trades Natural Gas State by State using Professional Weather Data and Novel Correlation Theory.
 
 
 """
